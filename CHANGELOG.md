@@ -3,6 +3,12 @@
 What is under a version here becomes the text of its release, and what the program shows before it updates. So it is written for
 those who use Smooth: what they will notice, in plain words.
 
+## 0.4.2
+
+### Fixed
+
+- The music pill now matches the height of the other bar items. Song titles and artist names stay centered, and notifications still expand when needed.
+
 ## 0.4.1
 
 ### Fixed
